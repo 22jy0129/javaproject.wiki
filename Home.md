@@ -1,0 +1,2 @@
+javaのクラス定義の方法について
+xxxxxxx xxxxxxxxxx xxxxxx
